@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bookmark</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&family=Pacifico&display=swap" rel="stylesheet">
+  <!-- bootstrap -->
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <!-- font awesome -->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <!-- custom css -->
+  <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+  <main class="py-4">
+    <div class="container">
+      <div class="title-container">
+      <h1 class=" text-center my-5"> Bookmarker</h1>
+      </div>
+      <div class="content">
+      <p class="text-center  my-5 fs-4 fw-bold"><i class="fa-solid fa-bookmark"></i> Bookmark your favorite sites <i class="fa-solid fa-bookmark"></i></p>
+
+      <!-- form -->
+      <div class="mb-4">
+        <label for="siteName" class="form-label fw-bold"><span><i class="fa-solid fa-book-bookmark fa-sm"></i></span> Site Name</label>
+        <input type="text" id="siteName" class="form-control mb-2" placeholder="Bookmark Name">
+        <div id="siteNameAlert" class="invalid-feedback d-none"></div>
+
+        <label for="siteUrl" class="form-label fw-bold"><span><i class="fa-solid fa-link fa-sm"></i></span> Site URL</label>
+        <input type="url" id="siteUrl" class="form-control mb-3" placeholder="Website URL">
+        <div id="siteUrlAlert" class="invalid-feedback d-none"></div>
+
+        <div class="row">
+          <div class="col-6">
+             <button id="addBtn" type="button" class="btn btn-danger px-5">Submit</button>
+              <button id="updateBtn" type="button" class="btn btn-warning d-none">Update</button>
+
+          </div>
+          <div class="col-6">
+             <input class="my-3" id="search" type="search" placeholder="🔍 Search by name…" style="max-width:280px">
+          </div>
+             
+        </div>
+      </div>
+    </div>
+     <!-- bookmarks container -->
+      <div class="bookmark-container border rounded my-5">
+        <!-- header row -->
+        <div class="row bg-light fw-bold text-center border-bottom py-2">
+          <div class="col-1">Index</div>
+          <div class="col-4">Website Name</div>
+          <div class="col-3">Visit</div>
+          <div class="col-4">Actions</div>
+        </div>
+        <!-- body -->
+        <div id="tbody"></div>
+      </div>
+  </div>
+  </main>
+
+  <!-- bootstrap js -->
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <!-- custom js -->
+  <script src="js/index.js"></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+body {
+  background-color: #faebd7; 
+  font-family: "PT Sans Caption", sans-serif;
+}
+
+.title-container {
+  text-align: center;
+}
+.container h1 {
+  position: relative;
+  display: inline-block;
+  font-family: 'Pacifico', cursive; 
+  font-size: 48px;
+  font-weight: 400;
+  color: #352E28;
+}
+.container h1::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 5px;
+  width: 100%;
+  height: 15px;
+  background-color: #FEC260; 
+  z-index: -1; 
+}
+.visites{
+  background-color: #9EB23B;
+  color: white;
+}
+.visites:hover{
+  background-color: #899b2f;
+  color: white;
+}
+
+.content{
+  border-bottom: 1px dashed black;
+  border-top: 1px dashed black;
+}
+.container p {
+  font-weight: bold; 
+  background: linear-gradient(to right, #3ca55c, #b5ac49); 
+  -webkit-background-clip: text; 
+  -webkit-text-fill-color: transparent; 
+}
+
+.bookmark-container .row {
+  align-items: center;
+  text-align: center;
+}
+
+.bookmark-container .row .col {
+  padding: 8px;
+  border-right: 1px solid #dee2e6;
+}
+
+.bookmark-container .row {
+  border-bottom: 1px solid #dee2e6;
+}
+
+.bookmark-container .row:last-child {
+  border-bottom: none;
+}
+
+.bookmark-container .col:last-child {
+  border-right: none;
+}
+
+
+.btn-danger {
+  background-color: #D1512D;
+}
+.btn-danger:hover{
+  background-color: #c54b2a;
+}
+
+
+
